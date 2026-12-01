@@ -1,0 +1,10 @@
+node_modules
+.next*
+.env*
+!.env.example
+out
+*.tsbuildinfo
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+Student-Records-System-Assignment.zip
